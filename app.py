@@ -1,11 +1,10 @@
 shoes = float(input("Enter shoes price: "))
 clothes = float(input("Enter clothes price: "))
 smartphone = float(input("Enter smartphone price: "))
-watch = float(input("Enter smartwatch price: "))
+watch = float(input("Enter smart watch price: "))
 bluetooth = float(input("Enter bluetooth price:"))
 speaker = float(input("Enter speaker price:"))
 
-
 total = shoes + clothes + smartphone + watch + bluetooth + speaker
 
-print("Total purchase amount =", total)
+print("Total purchase amount:", total)
